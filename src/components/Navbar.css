@@ -1,0 +1,18 @@
+/* Estilos básicos para la barra de navegación personalizada */
+
+ion-toolbar {
+  --background: #3880ff;
+  --color: #fff;
+}
+
+ion-title {
+  font-weight: bold;
+}
+
+ion-segment {
+  margin-top: 8px;
+}
+
+ion-searchbar {
+  margin-bottom: 0;
+}
